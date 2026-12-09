@@ -16,7 +16,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: DeterminateSystems/determinate-nix-action@16f94ba7aae399b9f9077c254b6719ec6de7e3e3 # v3
-      - uses: DeterminateSystems/flakehub-push@2769db2f8d26fe4fa21b37428901bc2b6a54e012 # main
+      - uses: DeterminateSystems/flakehub-push@75ba70a1cfa482468a799004d6f7f53033a2f3c8 # main
         with:
           visibility: public
           name: stfl/mcap-cli
